@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Shibitha",
+      "age": "20",
+      "city": "Kerala"
+    },
+    {
+      "id": "2",
+      "name": "Pooj",
+      "age": "18",
+      "city": "Mysore"
+    },
+    {
+      "id": "3",
+      "name": "Keerthu",
+      "age": "19",
+      "city": "Gobi"
+    },
+    {
+      "id": "4",
+      "name": "Kalps",
+      "age": "19",
+      "city": "Cbe"
+    }
+  ]
+}
